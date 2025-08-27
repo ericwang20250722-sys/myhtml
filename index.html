@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>端午節肉粽｜線上介紹與預購</title>
+  <meta name="description" content="端午節限定香菇肉粽、豬肉肉粽，介紹、規格與一鍵連到 Google 表單預購。" />
+  <meta property="og:title" content="端午節肉粽｜線上介紹與預購" />
+  <meta property="og:description" content="香菇肉粽、豬肉肉粽，手作好味道。點一下就到預購表單！" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🎋</text></svg>">
+  <!-- TailwindCSS CDN （單檔快速開發用） -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* 客製小樣式 */
+    .pattern {
+      background-image: radial-gradient(rgba(255,255,255,0.5) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+  </style>
+</head>
+<body class="bg-emerald-50 text-slate-800">
+  <!-- 頂端導覽 -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-white/70 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2 font-bold text-emerald-700">
+        <span class="text-2xl">🎋</span>
+        <span>端午肉粽</span>
+      </a>
+      <nav class="flex items-center gap-3">
+        <a href="#products" class="px-3 py-2 rounded-lg hover:bg-emerald-100">產品</a>
+        <a href="#faq" class="px-3 py-2 rounded-lg hover:bg-emerald-100">常見問題</a>
+        <a target="_blank" rel="noopener" id="formLinkTop"
+           href="https://forms.gle/UrRW8LWzDE2Skp8v8"
+           class="px-4 py-2 rounded-xl bg-emerald-600 text-white font-semibold shadow hover:bg-emerald-700">預購表單</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero 區 -->
+  <section id="top" class="pattern">
+    <div class="max-w-5xl mx-auto px-4 py-16 grid md:grid-cols-2 items-center gap-10">
+      <div>
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight text-emerald-800">
+          端午來一顆，心情不打結。
+        </h1>
+        <p class="mt-4 text-lg text-slate-700">
+          手作<span class="font-semibold">香菇肉粽</span>與<span class="font-semibold">豬肉肉粽</span>，糯米香、配料足，
+          一口咬下，像阿嬤的擁抱——溫柔又很有份量。
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a target="_blank" rel="noopener" id="formLinkHero"
+             href="https://forms.gle/UrRW8LWzDE2Skp8v8"
+             class="px-6 py-3 rounded-2xl bg-emerald-600 text-white font-semibold shadow-lg hover:bg-emerald-700">
+            立即預購（連到表單）
+          </a>
+          <a href="#products" class="px-6 py-3 rounded-2xl border border-emerald-300 hover:bg-white">
+            看產品介紹
+          </a>
+        </div>
+        <p class="mt-3 text-sm text-slate-500">※ 把表單網址換掉即可上線，下面有教學。</p>
+      </div>
+      <div class="relative">
+        <div class="aspect-square rounded-3xl bg-gradient-to-br from-emerald-200 to-emerald-100 shadow-inner flex items-center justify-center">
+          <div class="text-[5rem] md:text-[7rem]">🥟</div>
+        </div>
+        <p class="absolute -bottom-3 right-3 text-xs text-slate-500">（示意圖）外觀以實物為準</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 產品區 -->
+  <section id="products" class="bg-white">
+    <div class="max-w-5xl mx-auto px-4 py-14">
+      <h2 class="text-2xl md:text-3xl font-bold text-emerald-800">兩款人氣肉粽</h2>
+      <p class="mt-2 text-slate-600">嚴選食材、當天新鮮製作。能量滿滿，下午會議不打瞌睡（不保證）。</p>
+
+      <div class="mt-8 grid sm:grid-cols-2 gap-6">
+        <!-- 香菇肉粽 -->
+        <article class="rounded-2xl border bg-white shadow-sm hover:shadow-md transition overflow-hidden">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold text-slate-800">香菇肉粽</h3>
+            <ul class="mt-3 space-y-1 text-slate-700 list-disc list-inside">
+              <li>厚切五花、香菇 Q 彈入味</li>
+              <li>糯米粒粒分明，不黏牙</li>
+              <li>花生、蝦米、油蔥酥（可客製去某配料）</li>
+            </ul>
+            <!-- 如需價格，解除下行註解並填入數字
+            <p class="mt-4 text-lg font-bold text-emerald-700">NT$ XXX / 顆</p>-->
+            <a target="_blank" rel="noopener" href="https://forms.gle/UrRW8LWzDE2Skp8v8"
+               class="mt-5 inline-block px-4 py-2 rounded-xl bg-emerald-600 text-white hover:bg-emerald-700">我要預購</a>
+          </div>
+        </article>
+
+        <!-- 豬肉肉粽 -->
+        <article class="rounded-2xl border bg-white shadow-sm hover:shadow-md transition overflow-hidden">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold text-slate-800">豬肉肉粽</h3>
+            <ul class="mt-3 space-y-1 text-slate-700 list-disc list-inside">
+              <li>經典滷肉比例，肥瘦剛好</li>
+              <li>古早味調味，耐吃不膩</li>
+              <li>葷食｜可加購辣椒醬包</li>
+            </ul>
+            <!-- 如需價格，解除下行註解並填入數字
+            <p class="mt-4 text-lg font-bold text-emerald-700">NT$ XXX / 顆</p>-->
+            <a target="_blank" rel="noopener" href="https://forms.gle/UrRW8LWzDE2Skp8v8"
+               class="mt-5 inline-block px-4 py-2 rounded-xl bg-emerald-600 text-white hover:bg-emerald-700">我要預購</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- 配送 / 保存 -->
+      <div class="mt-10 grid md:grid-cols-3 gap-4">
+        <div class="rounded-xl border p-4 bg-emerald-50">
+          <h4 class="font-semibold text-emerald-800">保存方式</h4>
+          <p class="text-slate-700 mt-1">冷凍 14 天；食用前以電鍋蒸 20–25 分鐘。微波也可，但阿嬤說蒸的更香。</p>
+        </div>
+        <div class="rounded-xl border p-4 bg-emerald-50">
+          <h4 class="font-semibold text-emerald-800">出貨說明</h4>
+          <p class="text-slate-700 mt-1">接單現做，3–5 個工作天內寄出。大量訂購請先來信。</p>
+        </div>
+        <div class="rounded-xl border p-4 bg-emerald-50">
+          <h4 class="font-semibold text-emerald-800">過敏原資訊</h4>
+          <p class="text-slate-700 mt-1">本產品含花生、蝦米等，對相關食材過敏者請留意。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 直接嵌入 Google 表單（可選） -->
+  <section id="order" class="bg-emerald-50">
+    <div class="max-w-5xl mx-auto px-4 py-14">
+      <h2 class="text-2xl md:text-3xl font-bold text-emerald-800">線上預購表單</h2>
+      <div class="mt-6 rounded-2xl overflow-hidden border bg-white">
+        <iframe title="預購表單" loading="lazy" width="100%" height="900" frameborder="0"
+          src="https://forms.gle/UrRW8LWzDE2Skp8v8">
+          載入中…
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white">
+    <div class="max-w-5xl mx-auto px-4 py-14">
+      <h2 class="text-2xl md:text-3xl font-bold text-emerald-800">常見問題</h2>
+      <div class="mt-6 divide-y">
+        <details class="py-4 group">
+          <summary class="cursor-pointer font-medium text-slate-800 flex items-center justify-between">
+            我可以混搭口味嗎？
+            <span class="ml-4 text-slate-400 group-open:rotate-180 transition">⌄</span>
+          </summary>
+          <p class="mt-2 text-slate-700">可以，自由混搭。下單時在表單備註填寫數量與口味就行。</p>
+        </details>
+        <details class="py-4 group">
+          <summary class="cursor-pointer font-medium text-slate-800 flex items-center justify-between">
+            有提供企業/團購優惠嗎？
+            <span class="ml-4 text-slate-400 group-open:rotate-180 transition">⌄</span>
+          </summary>
+          <p class="mt-2 text-slate-700">有的，數量愈多越划算！請在表單中勾選「大量訂購」，我們會主動聯繫您。</p>
+        </details>
+        <details class="py-4 group">
+          <summary class="cursor-pointer font-medium text-slate-800 flex items-center justify-between">
+            為什麼沒有加香菜？
+            <span class="ml-4 text-slate-400 group-open:rotate-180 transition">⌄</span>
+          </summary>
+          <p class="mt-2 text-slate-700">因為它走心不走蔥。我們可客製加香菜（真的想要的話）。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-emerald-900 text-emerald-50">
+    <div class="max-w-5xl mx-auto px-4 py-10 grid md:grid-cols-2 gap-6 items-center">
+      <div>
+        <p class="font-semibold">端午肉粽</p>
+        <p class="text-sm mt-1 text-emerald-200">好吃是基本，吃飽才有力划龍舟。</p>
+      </div>
+      <div class="md:text-right">
+        <a target="_blank" rel="noopener" id="formLinkBottom"
+           href="https://forms.gle/UrRW8LWzDE2Skp8v8"
+           class="inline-block px-4 py-2 rounded-xl bg-white text-emerald-800 font-medium shadow hover:bg-emerald-100">立即前往預購表單</a>
+      </div>
+    </div>
+    <div class="text-center text-xs py-3 bg-emerald-950 text-emerald-200">© <span id="year"></span> 端午肉粽｜僅做示範頁面</div>
+  </footer>
+
+  <!-- 結構化資料（可協助 SEO） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "端午肉粽",
+    "url": "",
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "name": "香菇肉粽",
+          "description": "厚切五花與香菇，粒粒分明的糯米。"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "name": "豬肉肉粽",
+          "description": "經典滷肉比例，古早味調味。"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <script>
+    // 動態年份
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
